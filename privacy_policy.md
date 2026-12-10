@@ -3,7 +3,6 @@
 **Effective Date:** December 10, 2026  
 **Developer:** DAS TECH SOLUTIONS (DTS)  
 **App Name:** QR Maker Pro  
-**Package Name:** `com.dts.qrmakerpro`
 
 DAS TECH SOLUTIONS ("DTS") built the **QR Maker Pro** app as an ad-supported utility app. This SERVICE is provided by DAS TECH SOLUTIONS and is intended for use as is.
 
@@ -32,4 +31,4 @@ We may update our Privacy Policy from time to time. Thus, you are advised to rev
 ### 6. Contact Us
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
 * **Developer**: DAS TECH SOLUTIONS (DTS)
-* **Email**: support@dts.com
+* **Email**: support@dastechsooutions.online
